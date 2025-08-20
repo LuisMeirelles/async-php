@@ -1,0 +1,16 @@
+{
+    "name": "meirelles/async-php",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "Meirelles\\AsyncPhp\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Luis Meirelles"
+        }
+    ],
+    "minimum-stability": "stable",
+    "require": {}
+}

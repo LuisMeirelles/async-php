@@ -1,0 +1,7 @@
+services:
+  cli:
+    image: php:8.4-cli-alpine3.22
+    user: 1000:1000
+    volumes:
+      - .:/app
+    working_dir: /app
